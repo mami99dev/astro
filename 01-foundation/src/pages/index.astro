@@ -14,5 +14,15 @@ const title = 'Home Page'
 	</head>
 	<body>
 		<h1>{name}</h1>
+
+		<p>Momento actual: {new Date().toLocaleTimeString()}</p>
+		<p id="current-moment">Momento actual real: {}</p>
+
+		<script>
+			// Client only and client site rendering
+			const currentMoment = new Date().toLocaleTimeString()
+			const p = document.getElementById('current-moment') as HTMLElement
+			p.innerText = `Momento actual real: ${currentMoment}`
+		</script>
 	</body>
 </html>
