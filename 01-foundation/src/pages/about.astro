@@ -1,30 +1,18 @@
 ---
 import Navbar from "../components/Navbar.astro";
+import MainLayout from "../layouts/MainLayout.astro";
 
 const title = 'About'
+const pageName = 'About Page'
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" lang="es" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
-	</head>
-	<body>
-    <Navbar/>
+<MainLayout title={title}, pageName={pageName}>
+  <footer>Año: 2023</footer>
 
-		<h1>{title}</h1>
+  <script>
+    const date = new Date().getFullYear()
 
-		<footer>Año: 2023</footer>
-
-		<script>
-			const date = new Date().getFullYear()
-
-			const footer = document.querySelector('footer') as HTMLElement
-			footer.innerText = `Año: ${date}`
-		</script>
-	</body>
-</html>
+    const footer = document.querySelector('footer') as HTMLElement
+    footer.innerText = `Año: ${date}`
+  </script>
+</MainLayout>

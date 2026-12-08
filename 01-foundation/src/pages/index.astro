@@ -1,32 +1,20 @@
 ---
 import Navbar from "../components/Navbar.astro";
+import MainLayout from "../layouts/MainLayout.astro";
 
-const name = 'Isaac Eduardo Martinez Martinez'
+// Server only
 const title = 'Home Page'
+const pageName = 'Isaac Eduardo Martinez Martinez'
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" lang="es" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
-	</head>
-	<body>
-		<Navbar/>
+<MainLayout title={title} pageName={pageName}>
+	<p>Momento actual: {new Date().toLocaleTimeString()}</p>
+	<p id="current-moment">Momento actual real: {}</p>
 
-		<h1>{name}</h1>
-
-		<p>Momento actual: {new Date().toLocaleTimeString()}</p>
-		<p id="current-moment">Momento actual real: {}</p>
-
-		<script>
-			// Client only and client site rendering
-			const currentMoment = new Date().toLocaleTimeString()
-			const p = document.getElementById('current-moment') as HTMLElement
-			p.innerText = `Momento actual real: ${currentMoment}`
-		</script>
-	</body>
-</html>
+	<script>
+		// Client only and client site rendering
+		const currentMoment = new Date().toLocaleTimeString()
+		const p = document.getElementById('current-moment') as HTMLElement
+		p.innerText = `Momento actual real: ${currentMoment}`
+	</script>
+</MainLayout>
