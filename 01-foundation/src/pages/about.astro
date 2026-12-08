@@ -1,4 +1,6 @@
 ---
+import Navbar from "../components/Navbar.astro";
+
 const title = 'About'
 ---
 
@@ -12,11 +14,7 @@ const title = 'About'
 		<title>{title}</title>
 	</head>
 	<body>
-		<nav>
-			<a href="/">Home Page</a>
-			<a href="/about">About Page</a>
-			<a href="/contact">Contact Page</a>
-		</nav>
+    <Navbar/>
 
 		<h1>{title}</h1>
 
