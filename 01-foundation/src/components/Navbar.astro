@@ -3,8 +3,16 @@ const navTitle = 'Navigation'
 ---
 <span>{navTitle}</span>
 
-<nav>
+<nav id="navigation">
   <a href="/">Home Page</a>
   <a href="/about">About Page</a>
   <a href="/contact">Contact Page</a>
 </nav>
+
+<style>
+  #navigation {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+  }
+</style>
