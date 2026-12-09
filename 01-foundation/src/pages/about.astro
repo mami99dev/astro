@@ -1,4 +1,5 @@
 ---
+import CustomTitle from "../components/CustomTitle.astro";
 import Navbar from "../components/Navbar.astro";
 import MainLayout from "../layouts/MainLayout.astro";
 
@@ -7,12 +8,13 @@ const pageName = 'About Page'
 ---
 
 <MainLayout title={title}, pageName={pageName}>
-  <footer>Año: 2023</footer>
+  <h1>About</h1>
 
-  <script>
-    const date = new Date().getFullYear()
-
-    const footer = document.querySelector('footer') as HTMLElement
-    footer.innerText = `Año: ${date}`
-  </script>
+  <CustomTitle title="This is a custom title"/>
 </MainLayout>
+
+<style is:global>
+  h1 {
+    color: red;
+  }
+</style>
