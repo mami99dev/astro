@@ -4,7 +4,7 @@ import './../styles/global.css'
 
 interface Props {
 	title: string;
-	pageName: string;
+	pageName?: string;
 	age?: number;
 	isActive?: boolean;
 }
@@ -12,7 +12,7 @@ interface Props {
 const { title, pageName, age, isActive } = Astro.props
 
 ---
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="utf-8" lang="es" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
