@@ -26,8 +26,10 @@ const { title, pageName, age, isActive } = Astro.props
 	</head>
 	<body>
 		<Navbar/>
-
-		<h1>{pageName}</h1>
-		<slot/>
+		
+		<main>
+			<h1>{pageName}</h1>
+			<slot/>
+		</main>
 	</body>
 </html>
